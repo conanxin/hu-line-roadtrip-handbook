@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-label="沿胡焕庸线自驾：从黑河到腾冲理解中国">
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#0b6b57"/>
+      <stop offset="0.55" stop-color="#f7f5ef"/>
+      <stop offset="1" stop-color="#c87834"/>
+    </linearGradient>
+    <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse">
+      <path d="M44 0H0v44" fill="none" stroke="rgba(255,255,255,.24)" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect width="1200" height="630" fill="url(#grid)"/>
+  <path d="M705 72c74 14 132 50 168 106 32 50 70 68 125 86 54 17 88 56 77 101-12 51-74 67-109 102-38 39-38 96-90 115-55 19-103-20-159-14-64 7-112 61-174 41-56-18-60-86-108-119-46-31-119-21-153-68-34-46-9-101 33-132 43-32 63-73 98-118 50-65 152-119 292-100z" fill="rgba(255,250,240,.28)" stroke="rgba(22,68,56,.34)" stroke-width="5"/>
+  <path d="M743 118c42 31 65 71 68 120 3 50 37 79 82 105 32 19 46 47 30 75-18 31-59 28-88 51-33 26-43 78-87 83-41 5-64-38-106-41-43-4-80 33-120 15-39-18-32-67-64-93-35-28-91-15-109-54-18-38 12-70 48-88 35-18 49-54 78-89 50-58 157-122 268-84z" fill="none" stroke="rgba(255,250,240,.55)" stroke-width="3" stroke-dasharray="12 14"/>
+  <path d="M230 96 940 540" fill="none" stroke="#fffaf0" stroke-width="15" stroke-linecap="round" stroke-dasharray="28 25"/>
+  <path d="M190 445c120-78 218-108 332-95 94 10 164 58 264 63 82 5 148-18 225-58" fill="none" stroke="#164438" stroke-width="12" stroke-linecap="round"/>
+  <circle cx="230" cy="96" r="24" fill="#df6a1f"/>
+  <circle cx="940" cy="540" r="24" fill="#df6a1f"/>
+  <text x="90" y="170" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="64" font-weight="800" fill="#fffaf0">沿胡焕庸线自驾</text>
+  <text x="90" y="250" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="42" font-weight="700" fill="#173026">从黑河到腾冲理解中国</text>
+  <text x="90" y="324" font-family="system-ui, -apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="26" fill="#173026">森林 · 草原 · 黄土高原 · 秦岭 · 四川盆地 · 横断山 · 边地社会</text>
+  <text x="220" y="75" font-family="system-ui, sans-serif" font-size="26" font-weight="700" fill="#fffaf0">黑河</text>
+  <text x="952" y="592" font-family="system-ui, sans-serif" font-size="26" font-weight="700" fill="#173026">腾冲</text>
+</svg>

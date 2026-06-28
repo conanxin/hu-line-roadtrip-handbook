@@ -1,0 +1,19 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "properties": {
+        "name": "胡焕庸线可视化表达",
+        "note": "以黑河—腾冲端点作示意表达，不声称为精确行政边界。"
+      },
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [127.528, 50.245],
+          [98.49, 25.02]
+        ]
+      }
+    }
+  ]
+}

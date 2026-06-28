@@ -1,0 +1,27 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    { "type": "Feature", "properties": { "id": "heihe", "city": "黑河", "phaseGroup": "东北森林—农垦段" }, "geometry": { "type": "Point", "coordinates": [127.528, 50.245] } },
+    { "type": "Feature", "properties": { "id": "wudalianchi", "city": "五大连池", "phaseGroup": "东北森林—农垦段" }, "geometry": { "type": "Point", "coordinates": [126.197, 48.512] } },
+    { "type": "Feature", "properties": { "id": "qiqihar", "city": "齐齐哈尔", "phaseGroup": "东北森林—农垦段" }, "geometry": { "type": "Point", "coordinates": [123.918, 47.354] } },
+    { "type": "Feature", "properties": { "id": "ulanhot", "city": "乌兰浩特 / 科尔沁右翼前旗", "phaseGroup": "草原—农牧交错段" }, "geometry": { "type": "Point", "coordinates": [122.093, 46.072] } },
+    { "type": "Feature", "properties": { "id": "tongliao", "city": "通辽", "phaseGroup": "草原—农牧交错段" }, "geometry": { "type": "Point", "coordinates": [122.244, 43.653] } },
+    { "type": "Feature", "properties": { "id": "chifeng", "city": "赤峰", "phaseGroup": "草原—农牧交错段" }, "geometry": { "type": "Point", "coordinates": [118.889, 42.258] } },
+    { "type": "Feature", "properties": { "id": "chengde", "city": "承德", "phaseGroup": "华北—黄土高原段" }, "geometry": { "type": "Point", "coordinates": [117.939, 40.976] } },
+    { "type": "Feature", "properties": { "id": "datong-zhangjiakou", "city": "张家口 / 大同", "phaseGroup": "华北—黄土高原段" }, "geometry": { "type": "Point", "coordinates": [113.3, 40.076] } },
+    { "type": "Feature", "properties": { "id": "taiyuan", "city": "太原", "phaseGroup": "华北—黄土高原段" }, "geometry": { "type": "Point", "coordinates": [112.549, 37.87] } },
+    { "type": "Feature", "properties": { "id": "lvliang-linfen", "city": "吕梁 / 临汾", "phaseGroup": "华北—黄土高原段" }, "geometry": { "type": "Point", "coordinates": [111.519, 36.088] } },
+    { "type": "Feature", "properties": { "id": "yanan", "city": "延安", "phaseGroup": "华北—黄土高原段" }, "geometry": { "type": "Point", "coordinates": [109.489, 36.585] } },
+    { "type": "Feature", "properties": { "id": "xian", "city": "西安", "phaseGroup": "秦岭—四川盆地段" }, "geometry": { "type": "Point", "coordinates": [108.94, 34.341] } },
+    { "type": "Feature", "properties": { "id": "hanzhong", "city": "汉中", "phaseGroup": "秦岭—四川盆地段" }, "geometry": { "type": "Point", "coordinates": [107.023, 33.067] } },
+    { "type": "Feature", "properties": { "id": "guangyuan", "city": "广元 / 剑阁", "phaseGroup": "秦岭—四川盆地段" }, "geometry": { "type": "Point", "coordinates": [105.843, 32.435] } },
+    { "type": "Feature", "properties": { "id": "chengdu", "city": "成都", "phaseGroup": "秦岭—四川盆地段" }, "geometry": { "type": "Point", "coordinates": [104.066, 30.572] } },
+    { "type": "Feature", "properties": { "id": "yaan", "city": "雅安", "phaseGroup": "横断山—西南边地段" }, "geometry": { "type": "Point", "coordinates": [103.013, 29.98] } },
+    { "type": "Feature", "properties": { "id": "xichang", "city": "西昌 / 凉山", "phaseGroup": "横断山—西南边地段" }, "geometry": { "type": "Point", "coordinates": [102.267, 27.881] } },
+    { "type": "Feature", "properties": { "id": "panzhihua", "city": "攀枝花", "phaseGroup": "横断山—西南边地段" }, "geometry": { "type": "Point", "coordinates": [101.718, 26.582] } },
+    { "type": "Feature", "properties": { "id": "lijiang", "city": "丽江", "phaseGroup": "横断山—西南边地段" }, "geometry": { "type": "Point", "coordinates": [100.227, 26.855] } },
+    { "type": "Feature", "properties": { "id": "dali", "city": "大理", "phaseGroup": "横断山—西南边地段" }, "geometry": { "type": "Point", "coordinates": [100.267, 25.606] } },
+    { "type": "Feature", "properties": { "id": "baoshan", "city": "保山", "phaseGroup": "横断山—西南边地段" }, "geometry": { "type": "Point", "coordinates": [99.161, 25.112] } },
+    { "type": "Feature", "properties": { "id": "tengchong", "city": "腾冲", "phaseGroup": "横断山—西南边地段" }, "geometry": { "type": "Point", "coordinates": [98.49, 25.02] } }
+  ]
+}
