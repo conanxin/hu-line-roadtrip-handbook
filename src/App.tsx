@@ -200,6 +200,43 @@ function App() {
           </section>
         </div>
       </section>
+
+      <footer className="site-footer">
+        <div>
+          <strong>开源项目入口</strong>
+          <p>路线为研究旅行走廊示意；实际驾驶请以实时导航、天气、交通管制和道路施工信息为准。</p>
+        </div>
+        <nav aria-label="开源项目链接">
+          <a
+            href="https://github.com/conanxin/hu-line-roadtrip-handbook"
+            target="_blank"
+            rel="noreferrer"
+          >
+            GitHub 仓库
+          </a>
+          <a
+            href="https://github.com/conanxin/hu-line-roadtrip-handbook/releases/tag/v1.0.0"
+            target="_blank"
+            rel="noreferrer"
+          >
+            v1.0.0 Release
+          </a>
+          <a
+            href="https://github.com/conanxin/hu-line-roadtrip-handbook/blob/main/docs/SOURCES.md"
+            target="_blank"
+            rel="noreferrer"
+          >
+            数据与来源说明
+          </a>
+          <a
+            href="https://github.com/conanxin/hu-line-roadtrip-handbook/issues"
+            target="_blank"
+            rel="noreferrer"
+          >
+            反馈与贡献
+          </a>
+        </nav>
+      </footer>
     </main>
   )
 }

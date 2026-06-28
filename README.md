@@ -6,13 +6,13 @@
 
 技术栈：Vite + React + TypeScript + Leaflet + OpenStreetMap。
 
-在线预览：
+## 在线访问
 
-- Vercel:
-- Netlify:
-- GitHub Pages:
+- 在线页面：https://conanxin.github.io/hu-line-roadtrip-handbook/
+- GitHub 仓库：https://github.com/conanxin/hu-line-roadtrip-handbook
+- v1.0.0 Release：https://github.com/conanxin/hu-line-roadtrip-handbook/releases/tag/v1.0.0
 
-## 本地运行
+## 快速开始
 
 ```bash
 npm install
@@ -105,7 +105,7 @@ Vercel / Netlify 根路径部署：
 
 GitHub Pages 子路径部署：
 
-- 如果仓库名为 `hu-line-roadtrip-handbook`，并部署到 `https://<username>.github.io/hu-line-roadtrip-handbook/`，构建时需要设置：
+- 如果仓库名为 `hu-line-roadtrip-handbook`，并部署到 `https://conanxin.github.io/hu-line-roadtrip-handbook/`，构建时需要设置：
 
 ```bash
 VITE_BASE_PATH=/hu-line-roadtrip-handbook/ npm run build

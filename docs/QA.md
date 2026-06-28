@@ -43,3 +43,15 @@ npm run dev
 - [ ] 自驾路线表述为研究旅行走廊，不是实时导航路线。
 - [ ] 距离、时间、路况和补给说明均标注为估算或需实时核验。
 - [ ] 图片版权归原作者或来源项目所有，本项目只记录来源信息。
+
+## 发布后线上检查
+
+- [ ] GitHub Pages 首页可访问：<https://conanxin.github.io/hu-line-roadtrip-handbook/>
+- [ ] GitHub Pages 子路径资源正常加载，CSS、JS、favicon 和 `og-image.svg` 不 404。
+- [ ] og-image 可访问：<https://conanxin.github.io/hu-line-roadtrip-handbook/og-image.svg>
+- [ ] 地图瓦片加载，OpenStreetMap attribution 可见。
+- [ ] marker popup 可用，点击“查看详情”能滚动到站点卡。
+- [ ] README 在线链接正确，指向 Pages、GitHub 仓库和 v1.0.0 Release。
+- [ ] Release 链接正确：<https://github.com/conanxin/hu-line-roadtrip-handbook/releases/tag/v1.0.0>
+- [ ] hash 直达可用，例如 <https://conanxin.github.io/hu-line-roadtrip-handbook/#stop-chengdu>
+- [ ] 移动端可用，compact toolbar 可见，页面无横向溢出。

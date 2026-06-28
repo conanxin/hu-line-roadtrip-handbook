@@ -125,6 +125,8 @@ itinerary.forEach((stop) => {
   requireString(stop.recommendedArrival, `${prefix}.recommendedArrival`)
   requireArray(stop.observe, `${prefix}.observe`)
   requireArray(stop.fieldNotes, `${prefix}.fieldNotes`)
+  requireArray(stop.sights, `${prefix}.sights`)
+  requireArray(stop.food, `${prefix}.food`)
   requireArray(stop.questions, `${prefix}.questions`)
   requireArray(stop.readings, `${prefix}.readings`)
   if (!phaseIds.has(stop.phaseGroup)) {

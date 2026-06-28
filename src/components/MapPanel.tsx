@@ -262,6 +262,9 @@ export function MapPanel({
               </button>
             ))}
           </div>
+          <p className="route-disclaimer">
+            本路线为研究旅行走廊示意，不是道路级导航路线；实际驾驶请以实时导航、天气、交通管制和道路施工信息为准。
+          </p>
         </aside>
       </div>
     </section>
